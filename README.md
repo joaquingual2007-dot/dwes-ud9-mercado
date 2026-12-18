@@ -30,6 +30,10 @@ Las vistas (HTML) ya están hechas: tú te ocupas de hablar con la base de datos
      docker exec -i dwes-db mysql -udwes -pdwes < www/ud9-mercado/sql/mercado_gremio.sql
      ```
 
+     ## Uso de la IA
+
+He usado la IA para el README, MEMORIA y en forma de apoyo a lo largo del proyecto.
+
 4. Abre <http://localhost:8080/ud9-mercado/>
 
 > El script se puede ejecutar todas las veces que quieras: borra la base de datos y la vuelve a crear con los datos iniciales.
