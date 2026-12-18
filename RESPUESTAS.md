@@ -61,20 +61,39 @@ SELECT id, usuario FROM legado_usuarios
 
 ## Capturas de pantalla
 
-> **Pendiente:** añadir las capturas tras probar cada página en `http://localhost:8080/ud9-mercado/`.
-
 - **Paso 1 · Conexión PDO (`01_conexion.php`):**
-  *(Insertar aquí captura del paso 1 en verde)*
+
+  ![Paso 1 · Conexión PDO en verde](capturas/01_conexion.png)
+
 - **Paso 2 · Catálogo con filtros (`02_catalogo.php`):**
-  *(Insertar aquí captura con filtros y ordenación)*
+
+  ![Paso 2 · Catálogo con filtros y ordenación](capturas/02_catalogo.png)
+
 - **Paso 4 · CRUD de objetos (`04_objetos.php` / `objeto_form.php`):**
-  *(Insertar aquí captura con `Martillo <b>de</b> Thor` escapado y mensajes de validación/clave ajena)*
+
+  ![Paso 4 · Martillo escapado en el listado de objetos](capturas/04_crud_martillo.png)
+
+  ![Paso 4 · Error de clave ajena al intentar borrar objeto con compras](capturas/04_crud.png)
+
+  ![Paso 4 · Validación de nombre duplicado en formulario](capturas/04_crud_validacion.png)
+
 - **Paso 5 · Inyección SQL y login seguro (`05_login.php`):**
-  *(Insertar aquí captura del ataque en login inseguro y acceso correcto en login seguro)*
+
+  ![Paso 5 · Acceso correcto en login seguro](capturas/05_login_seguro.png)
+
+  ![Paso 5 · Ataque de inyección SQL en login inseguro](capturas/05_login_ataque.png)
+
 - **Paso 6 · Compra como transacción (`06_comprar.php`):**
-  *(Insertar aquí captura de la traza y el efecto con/sin transacción)*
+
+  ![Paso 6 · Fallo simulado con transacción (ROLLBACK)](capturas/06_compra_rollback.png)
+
+  ![Paso 6 · Fallo simulado sin transacción](capturas/06_compra_sin_tx.png)
+
 - **Paso 7 · Importación CSV (`07_csv.php`):**
-  *(Insertar aquí captura de la importación correcta `3 nuevos y 2 actualizados` y del rechazo con rollback)*
+
+  ![Paso 7 · CSV con errores rechazado con ROLLBACK](capturas/07_csv_error.png)
+
+  ![Paso 7 · Importación CSV correcta (3 nuevos y 2 actualizados)](capturas/07_csv_ok.png)
 
 ---
 
